@@ -1,0 +1,14 @@
+body{
+  font-family: "Comic Relief", system-ui;
+  background-color: rgb(255, 121, 121);
+}
+
+.comic-relief-regular {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.title{
+  color: rgb(0, 208, 255);
+}
